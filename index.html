@@ -40,11 +40,11 @@ p.m{color:var(--m);max-width:72ch}
 </style></head><body><div class="w">
 <span class="tag">Orayon · checkout da Hubla</span>
 <h1>Agency Machine, Orquestrador e Content Machine</h1>
-<p class="m">Capas do checkout da Hubla nas medidas que o painel pede. São duas versões. A <b>original</b> segue a arte e o texto dos checkouts da Hotmart. A <b>criativa</b> é a nova proposta: palavra gigante atrás da pessoa, o time do Agency Machine dentro do balão da marca e uma faixa com os destaques. Escolha a versão e o produto.</p>
+<p class="m">Capas do checkout da Hubla nas medidas que o painel pede. São duas versões. A <b>nova</b> tem imagens criadas do zero para cada produto, na mesma linguagem das capas das aulas: o Serakides com a agência dentro do balão, o Serakides no comando sem precisar estar em cada tarefa, e a Iza produzindo conteúdo em várias frentes ao mesmo tempo. A <b>original</b> segue a arte e o texto dos checkouts da Hotmart. Escolha a versão e o produto.</p>
 
 <div class="sel" id="sv"><span>Versão</span></div>
 <div class="sel" id="sp"><span>Produto</span></div>
-<a class="baixar" id="zip" href="#">Baixar as 12 capas (.zip)</a>
+<a class="baixar" id="zip" href="#">Baixar as capas (.zip)</a>
 
 <div id="out"></div>
 
@@ -54,10 +54,10 @@ p.m{color:var(--m);max-width:72ch}
 </div>
 </div>
 <script>
-const V={'v1-original':'Original (Hotmart)','v2-criativa':'Criativa (nova)'};
+const V={'v3':'Nova','v1-original':'Original (Hotmart)'};
 const PR=['Agency Machine','O Orquestrador','Content Machine'];
 const PC=[['01 Banner desktop (Tela cheia, Grande) 1920x340','jpg'],['02 Banner desktop (Ajuste ao conteudo, com lateral) 937x340','jpg'],['03 Banner mobile 430x340','jpg'],['04 Imagem lateral desktop 340x960','jpg'],['05 Imagem lateral mobile 420x794','jpg'],['06 Imagem de rodape desktop (Grande) 580x340','jpg'],['07 Imagem de rodape mobile (Grande) 420x340','jpg'],['08 Selo de garantia desktop 580x145','png'],['09 Selo de garantia mobile 420x145','png'],['10 Imagem da previa do link 1200x630','jpg'],['11 Logo do criador 300x300','png'],['12 Imagem do produto 1280x720','jpg']];
-const u=new URLSearchParams(location.search);let v=u.get('v')||'v2-criativa',p=u.get('p')||PR[0];
+const u=new URLSearchParams(location.search);let v=(V[u.get('v')]?u.get('v'):'v3'),p=u.get('p')||PR[0];
 const enc=s=>encodeURIComponent(s);
 const src=i=>`${v}/${enc(p)}/${enc(p+' - '+PC[i][0]+'.'+PC[i][1])}`;
 function botoes(){

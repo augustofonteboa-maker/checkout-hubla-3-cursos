@@ -6,8 +6,8 @@ Capas para o checkout da Hubla dos três produtos, nas medidas que o painel pede
 
 ## Duas versões
 
+- `v3/`: a versão nova. Imagens criadas do zero para cada produto, na linguagem das capas das aulas. Cada pasta traz também a imagem sem texto, para usar em outras peças.
 - `v1-original/`: segue a arte e o texto dos checkouts da Hotmart.
-- `v2-criativa/`: a nova proposta. Palavra gigante atrás da pessoa, o time do Agency Machine dentro do balão da marca e uma faixa com os destaques.
 
 Cada produto tem 12 capas. O `.zip` de cada produto e versão fica em `downloads/`.
 
