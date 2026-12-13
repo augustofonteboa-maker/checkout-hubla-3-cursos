@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout da Hubla · Agency Machine, Orquestrador e Content Machine</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d0907;--c:#171009;--t:#fff6ee;--m:rgba(255,246,238,.6);--a:#FF8928;--g:linear-gradient(90deg,#FFC351,#FF8928 45%,#FF4B29 80%,#C8160C)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--t);font:15px/1.5 'Funnel Display',system-ui,sans-serif;padding:40px 16px 90px}
+.w{max-width:1180px;margin:0 auto}
+.tag{font:700 11px/1 'Space Mono',monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--a)}
+h1{font-size:36px;font-weight:600;letter-spacing:-.03em;line-height:1.05;margin:12px 0 10px}
+h2{font-size:20px;font-weight:600;letter-spacing:-.02em;margin:44px 0 6px}
+p.m{color:var(--m);max-width:72ch}
+.sel{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.sel button{font:600 14px 'Funnel Display',sans-serif;color:var(--t);background:var(--c);border:0;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);border-radius:999px;padding:10px 18px;cursor:pointer}
+.sel button.on{background:var(--g);color:#160a04;box-shadow:none}
+.sel span{font:700 11px 'Space Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--m);align-self:center;margin-right:6px;min-width:70px}
+.baixar{display:inline-flex;margin-top:18px;font:700 12px 'Space Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#160a04;background:var(--g);padding:12px 18px;border-radius:10px;text-decoration:none}
+.sim{margin-top:16px;border-radius:14px;overflow:hidden;background:#120c09;box-shadow:0 0 0 1px rgba(255,255,255,.1)}
+.sim img{display:block;max-width:100%}
+.ban{width:100%;height:340px;object-fit:cover}
+.corpo{display:flex;justify-content:center;gap:20px;padding:28px 12px}
+.form{width:520px;display:grid;gap:12px;align-content:start}
+.campo{height:44px;border-radius:8px;background:rgba(255,255,255,.07)}
+.btn{height:50px;border-radius:8px;background:var(--g);color:#160a04;font-weight:700;display:grid;place-items:center}
+.lat{width:300px;height:auto;align-self:flex-start}
+.rod{width:100%;height:auto;border-radius:8px}
+.cel{width:390px;max-width:100%;margin:16px auto 0;border-radius:28px;overflow:hidden;background:#120c09;box-shadow:0 0 0 8px #222,0 0 0 9px #444}
+.cel .ban{height:auto}
+.cel .pad{padding:16px;display:grid;gap:12px}
+.lista{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:16px}
+.lista figure{background:var(--c);border-radius:12px;padding:12px}
+.lista img{width:100%;height:180px;object-fit:contain;background:repeating-conic-gradient(#1d1d1d 0 25%,#262626 0 50%) 0 0/16px 16px;border-radius:6px}
+.lista figcaption{font-size:12.5px;color:var(--m);margin-top:8px}
+.lista a{color:var(--a)}
+.nota{margin-top:44px;padding:18px 20px;border-radius:12px;background:var(--c);color:var(--m);font-size:14px}
+.nota b{color:var(--t)}
+@media(max-width:860px){.corpo{flex-direction:column;align-items:center}.lat{width:100%}.ban{height:auto}}
+</style></head><body><div class="w">
+<span class="tag">Orayon · checkout da Hubla</span>
+<h1>Agency Machine, Orquestrador e Content Machine</h1>
+<p class="m">Capas do checkout da Hubla nas medidas que o painel pede. São duas versões. A <b>original</b> segue a arte e o texto dos checkouts da Hotmart. A <b>criativa</b> é a nova proposta: palavra gigante atrás da pessoa, o time do Agency Machine dentro do balão da marca e uma faixa com os destaques. Escolha a versão e o produto.</p>
+
+<div class="sel" id="sv"><span>Versão</span></div>
+<div class="sel" id="sp"><span>Produto</span></div>
+<a class="baixar" id="zip" href="#">Baixar as 12 capas (.zip)</a>
+
+<div id="out"></div>
+
+<div class="nota">
+<b>Como usar na Hubla.</b> Layout "Banner, lateral e rodapé", tema escuro. Banner: use a capa 02 em "Ajuste ao conteúdo" ou a 01 em "Tela cheia" (o conteúdo fica no centro, então funciona de 1280 a 1920 de largura). Deixe o campo <b>Logo do criador</b> vazio, porque a Hubla coloca esse logo por cima do banner e o banner já traz o logo do produto (a capa 11 fica de reserva). As imagens estão em tamanho dobrado, para ficarem nítidas em telas de alta resolução.<br><br>
+<b>Garantia de 7 dias</b> no selo: é o prazo mínimo da lei. Se algum produto tiver prazo maior, o selo precisa ser trocado.
+</div>
+</div>
+<script>
+const V={'v1-original':'Original (Hotmart)','v2-criativa':'Criativa (nova)'};
+const PR=['Agency Machine','O Orquestrador','Content Machine'];
+const PC=[['01 Banner desktop (Tela cheia, Grande) 1920x340','jpg'],['02 Banner desktop (Ajuste ao conteudo, com lateral) 937x340','jpg'],['03 Banner mobile 430x340','jpg'],['04 Imagem lateral desktop 340x960','jpg'],['05 Imagem lateral mobile 420x794','jpg'],['06 Imagem de rodape desktop (Grande) 580x340','jpg'],['07 Imagem de rodape mobile (Grande) 420x340','jpg'],['08 Selo de garantia desktop 580x145','png'],['09 Selo de garantia mobile 420x145','png'],['10 Imagem da previa do link 1200x630','jpg'],['11 Logo do criador 300x300','png'],['12 Imagem do produto 1280x720','jpg']];
+const u=new URLSearchParams(location.search);let v=u.get('v')||'v2-criativa',p=u.get('p')||PR[0];
+const enc=s=>encodeURIComponent(s);
+const src=i=>`${v}/${enc(p)}/${enc(p+' - '+PC[i][0]+'.'+PC[i][1])}`;
+function botoes(){
+ document.getElementById('sv').innerHTML='<span>Versão</span>'+Object.keys(V).map(k=>`<button class="${k===v?'on':''}" data-v="${k}">${V[k]}</button>`).join('');
+ document.getElementById('sp').innerHTML='<span>Produto</span>'+PR.map(k=>`<button class="${k===p?'on':''}" data-p="${k}">${k}</button>`).join('');
+ document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{v=b.dataset.v;tela()});
+ document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{p=b.dataset.p;tela()});
+}
+function tela(){
+ botoes();history.replaceState(null,'',`?v=${v}&p=${enc(p)}`);
+ document.getElementById('zip').href=`downloads/${enc(v+' - '+p+'.zip')}`;
+ document.getElementById('out').innerHTML=`
+ <h2>Computador</h2><p class="m">Banner em "Ajuste ao conteúdo", imagem lateral à direita, rodapé e selo embaixo do formulário.</p>
+ <div class="sim"><div style="display:flex;justify-content:center;padding:20px 12px 0"><img src="${src(1)}" alt="" style="width:820px;border-radius:8px"></div>
+  <div class="corpo"><div class="form"><div class="campo"></div><div class="campo"></div><div class="campo"></div><div class="campo"></div><div class="btn">Comprar agora</div>
+  <img class="rod" src="${src(5)}" alt=""><img src="${src(7)}" alt="" style="width:100%"></div><img class="lat" src="${src(3)}" alt=""></div></div>
+ <h2>Computador, banner em tela cheia</h2><p class="m">Capa 01, para a opção "Tela cheia".</p>
+ <div class="sim"><img class="ban" src="${src(0)}" alt=""></div>
+ <h2>Celular</h2>
+ <div class="cel"><img class="ban" src="${src(2)}" alt=""><div class="pad"><img src="${src(4)}" alt="" style="width:100%;border-radius:8px">
+  <div class="campo"></div><div class="campo"></div><div class="campo"></div><div class="btn">Comprar agora</div>
+  <img src="${src(6)}" alt="" style="width:100%;border-radius:8px"><img src="${src(8)}" alt="" style="width:100%"></div></div>
+ <h2>As 12 capas</h2>
+ <div class="lista">${PC.map((c,i)=>`<figure><img src="${src(i)}" alt="" loading="lazy"><figcaption>${c[0]}<br><a href="${src(i)}" download>Baixar</a></figcaption></figure>`).join('')}</div>`;
+}
+tela();
+</script></body></html>
